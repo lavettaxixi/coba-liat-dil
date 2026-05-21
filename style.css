@@ -1,0 +1,775 @@
+/* Reset & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fafafa;
+    color: #212121;
+    line-height: 1.6;
+    min-height: 100vh;
+    text-rendering: optimizeLegibility;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: inherit;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+/* Judul Section Umum */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #000;
+    margin-bottom: 40px;
+    letter-spacing: -0.02em;
+    position: relative;
+    padding-bottom: 24px;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #1565c0, transparent);
+    margin: 16px auto 0;
+    border-radius: 2px;
+}
+
+/* Header / Hero Section */
+.hero {
+    background: linear-gradient(135deg, #1565c0 0%, #0d47a1 100%);
+    color: #fff;
+    text-align: center;
+    padding: 100px 20px 90px;
+    border-bottom: none;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(13, 71, 161, 0.2);
+}
+
+.hero::after {
+    display: none;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.badge-proposal {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.25);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+    backdrop-filter: blur(10px);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    letter-spacing: -0.03em;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.95);
+    max-width: 640px;
+    margin: 0 auto;
+    font-style: normal;
+    font-weight: 400;
+}
+
+/* Bagian Grid & Kontainer Kartu */
+.arguments {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.arguments::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e8eaf6, transparent);
+}
+
+.arguments::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e8eaf6, transparent);
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 26px;
+}
+
+/* Kartu Alasan & Laptop */
+.card {
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    border: none;
+    border-top: 4px solid #1565c0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+}
+
+.card-icon {
+    font-size: 2rem;
+    color: #1565c0;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    color: #000;
+    margin-bottom: 14px;
+    font-weight: 800;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.7;
+}
+
+/* Spesifik Kartu Laptop */
+.laptop-section {
+    background-color: transparent;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.laptop-card {
+    padding: 28px;
+    border-radius: 8px;
+    border: none;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.laptop-img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    background-color: #e8eaf6;
+}
+
+.laptop-badge {
+    align-self: flex-start;
+    font-size: 0.7rem;
+    background: #1565c0;
+    color: #fff;
+    padding: 6px 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 14px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.processor-info {
+    font-weight: 800;
+    color: #000 !important;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.laptop-desc {
+    font-size: 0.95rem !important;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+/* Grup Tombol E-Commerce */
+.ecommerce-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: auto; /* Memaksa tombol sejajar di bagian bawah kartu */
+}
+
+.btn-eco {
+    text-align: center;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.btn-tokopedia {
+    background-color: transparent;
+    color: #03ac0e;
+    border: 1px solid #03ac0e;
+}
+
+.btn-tokopedia:hover {
+    background-color: #03ac0e;
+    color: #ffffff;
+}
+
+.btn-shopee {
+    background-color: transparent;
+    color: #ee4d2d;
+    border: 1px solid #ee4d2d;
+}
+
+.btn-shopee:hover {
+    background-color: #ee4d2d;
+    color: #ffffff;
+}
+
+/* Bagian Tabel */
+.specs {
+    padding: 80px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.specs::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e8eaf6, transparent);
+}
+
+.specs::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e8eaf6, transparent);
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+    font-size: 0.95rem;
+}
+
+th {
+    background-color: #1565c0;
+    color: #fff;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #f5f5f5;
+}
+
+tr:hover {
+    background-color: #eeeeee;
+}
+
+/* Bagian Penutup (Footer) */
+.footer {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff;
+    border-top: 2px solid #e8eaf6;
+    position: relative;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: #1565c0;
+    border-radius: 2px;
+}
+
+.footer p {
+    font-style: italic;
+    font-size: 1.3rem;
+    color: #333;
+    margin-bottom: 28px;
+    font-weight: 600;
+}
+
+/* Tombol Emas Utama */
+.btn-gold {
+    background: #1565c0;
+    color: #fff;
+    border: none;
+    padding: 14px 40px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(21, 101, 192, 0.3);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    text-transform: uppercase;
+}
+
+.btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(21, 101, 192, 0.4);
+}
+
+/* STYLING KOTAK POP-UP (MODAL) */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-box {
+    background-color: #fff;
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+    position: relative;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: popupFade 0.35s ease-out;
+}
+
+@keyframes popupFade {
+    from { transform: translateY(18px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.tombol-tutup {
+    position: absolute;
+    right: 18px;
+    top: 16px;
+    font-size: 1.8rem;
+    color: #999;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tombol-tutup:hover {
+    color: #000;
+}
+
+.modal-badge {
+    font-size: 0.7rem;
+    color: #000;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.modal-box h2 {
+    font-size: 1.6rem;
+    color: #000;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.modal-divider {
+    height: 1px;
+    background-color: #e8eaf6;
+    margin-bottom: 22px;
+}
+
+.recommendation-category h3 {
+    font-size: 1.1rem;
+    color: #000;
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.modal-desc {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.7;
+}
+
+.harga-tag {
+    background-color: #e8eaf6;
+    color: #1565c0;
+    border-left: 4px solid #1565c0;
+    padding: 16px;
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    margin-top: 26px;
+    border-radius: 4px;
+}
+
+/* RESPONSIVE UNTUK LAYAR HP - Tablet (768px and below) */
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 16px 50px;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+        line-height: 1.2;
+    }
+    .hero p {
+        font-size: 0.95rem;
+    }
+    .badge-proposal {
+        font-size: 0.65rem;
+        padding: 6px 14px;
+    }
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    .arguments {
+        padding: 60px 16px;
+    }
+    .grid-container {
+        gap: 16px;
+    }
+    .card {
+        padding: 24px 20px;
+    }
+    .card h3 {
+        font-size: 1.2rem;
+    }
+    .card p {
+        font-size: 0.9rem;
+    }
+    .card-icon {
+        font-size: 1.8rem;
+    }
+    .laptop-section {
+        padding: 40px 16px;
+    }
+    .laptop-card {
+        padding: 18px;
+    }
+    .laptop-img {
+        height: 160px;
+        margin-bottom: 14px;
+    }
+    .laptop-badge {
+        font-size: 0.65rem;
+        padding: 5px 10px;
+    }
+    .processor-info {
+        font-size: 0.85rem;
+    }
+    .laptop-desc {
+        font-size: 0.85rem !important;
+    }
+    .ecommerce-buttons {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-top: 16px;
+    }
+    .btn-eco {
+        padding: 9px 8px;
+        font-size: 0.8rem;
+    }
+    .specs {
+        padding: 60px 16px;
+    }
+    th, td {
+        padding: 12px 10px;
+        font-size: 0.85rem;
+    }
+    table {
+        font-size: 0.85rem;
+    }
+    .footer {
+        padding: 60px 16px;
+    }
+    .footer p {
+        font-size: 1.1rem;
+        margin-bottom: 20px;
+    }
+    .btn-gold {
+        padding: 12px 32px;
+        font-size: 0.9rem;
+    }
+    .modal-box {
+        padding: 32px 20px;
+        margin: 20px;
+    }
+    .modal-box h2 {
+        font-size: 1.4rem;
+    }
+    .recommendation-category h3 {
+        font-size: 1rem;
+    }
+    .modal-desc {
+        font-size: 0.9rem;
+    }
+    .harga-tag {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+}
+
+/* RESPONSIVE UNTUK LAYAR HP KECIL - Mobile (480px and below) */
+@media (max-width: 480px) {
+    * {
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    html, body {
+        font-size: 16px;
+    }
+    
+    .hero {
+        padding: 50px 12px 45px;
+    }
+    .hero h1 {
+        font-size: 1.8rem;
+        line-height: 1.15;
+        margin-bottom: 16px;
+    }
+    .hero p {
+        font-size: 0.9rem;
+        line-height: 1.5;
+    }
+    .badge-proposal {
+        font-size: 0.6rem;
+        padding: 6px 12px;
+        margin-bottom: 16px;
+    }
+    .hero-overlay {
+        max-width: 100%;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+        margin-bottom: 24px;
+        font-weight: 800;
+    }
+    
+    .arguments {
+        padding: 40px 12px;
+    }
+    .grid-container {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .card {
+        padding: 18px 16px;
+        border-radius: 8px;
+    }
+    .card h3 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+    .card p {
+        font-size: 0.85rem;
+        line-height: 1.6;
+    }
+    .card-icon {
+        font-size: 1.5rem;
+        margin-bottom: 12px;
+    }
+    
+    .laptop-section {
+        padding: 40px 12px;
+    }
+    .laptop-card {
+        padding: 14px;
+        border-radius: 8px;
+    }
+    .laptop-img {
+        height: 140px;
+        margin-bottom: 12px;
+        border-radius: 6px;
+    }
+    .laptop-badge {
+        font-size: 0.6rem;
+        padding: 4px 8px;
+        margin-bottom: 10px;
+        border-radius: 3px;
+    }
+    .laptop-card h3 {
+        font-size: 1rem;
+        margin-bottom: 8px;
+    }
+    .processor-info {
+        font-size: 0.8rem;
+        margin-bottom: 8px;
+    }
+    .laptop-desc {
+        font-size: 0.8rem !important;
+        margin-bottom: 16px;
+        line-height: 1.5;
+    }
+    
+    .ecommerce-buttons {
+        grid-template-columns: 1fr;
+        gap: 6px;
+        margin-top: 12px;
+    }
+    .btn-eco {
+        padding: 8px 6px;
+        font-size: 0.75rem;
+        border-radius: 3px;
+        font-weight: 600;
+    }
+    
+    .specs {
+        padding: 40px 12px;
+    }
+    .table-wrapper {
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    th, td {
+        padding: 10px 8px;
+        font-size: 0.8rem;
+    }
+    table {
+        font-size: 0.8rem;
+    }
+    tr:nth-child(even) {
+        background-color: #f5f5f5;
+    }
+    
+    .footer {
+        padding: 50px 12px;
+        border-top: 1px solid #eeeeee;
+    }
+    .footer p {
+        font-size: 1rem;
+        margin-bottom: 18px;
+        font-weight: 600;
+        line-height: 1.5;
+    }
+    .btn-gold {
+        padding: 11px 28px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.3px;
+        border-radius: 4px;
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    /* Modal untuk Mobile */
+    .modal-overlay {
+        padding: 12px;
+    }
+    .modal-box {
+        padding: 24px 18px;
+        max-width: 100%;
+        border-radius: 12px;
+    }
+    .tombol-tutup {
+        right: 14px;
+        top: 12px;
+        font-size: 1.6rem;
+    }
+    .modal-badge {
+        font-size: 0.65rem;
+        letter-spacing: 1px;
+    }
+    .modal-box h2 {
+        font-size: 1.3rem;
+        margin-top: 8px;
+        margin-bottom: 16px;
+    }
+    .recommendation-category {
+        margin-bottom: 12px !important;
+    }
+    .recommendation-category h3 {
+        font-size: 0.95rem;
+        margin-bottom: 6px;
+    }
+    .modal-desc {
+        font-size: 0.8rem;
+        line-height: 1.6;
+    }
+    .modal-divider {
+        margin-bottom: 16px;
+        height: 1px;
+    }
+    .harga-tag {
+        font-size: 0.85rem;
+        padding: 10px 12px;
+        margin-top: 16px;
+        border-radius: 4px;
+        border-left: 3px solid #1565c0;
+    }
+}
